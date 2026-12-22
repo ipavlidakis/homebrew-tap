@@ -1,8 +1,8 @@
 class AiButler < Formula
   desc "Clean up disposable scratch and build caches for settled T3 work"
   homepage "https://github.com/ipavlidakis/ai-butler"
-  url "https://github.com/ipavlidakis/ai-butler/archive/refs/tags/v0.6.1.tar.gz"
-  sha256 "c238966784d3927a74a1639536d84fcf588bfbfd2f65bb1aab1be352d86ca65f"
+  url "https://github.com/ipavlidakis/ai-butler/archive/refs/tags/v0.6.2.tar.gz"
+  sha256 "f3ebd266a72144bb02b97d9a99bce04c19345f2a5909e4cdce62c4fc7426ddae"
 
   depends_on macos: :sonoma
 
